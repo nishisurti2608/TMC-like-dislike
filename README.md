@@ -1,6 +1,6 @@
 # TMC feedback
 
-Public URL: https://tmc-feedback-demo.netlify.app/
+Public URL: https://tmc-feedback.netlify.app/
 
 Separate static website for TMC restaurant feedback. The existing menu website is unchanged.
 
