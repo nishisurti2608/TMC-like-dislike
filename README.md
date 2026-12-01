@@ -1,12 +1,12 @@
-# TMC feedback preview
+# TMC feedback
 
 Public URL: https://tmc-feedback-demo.netlify.app/
 
 Separate static website for TMC restaurant feedback. The existing menu website is unchanged.
 
-- Thumbs up opens `dist/google-review-demo.html`, an explicitly labelled placeholder. Replace links in all three HTML pages and the like-button destination in `dist/app.js` when the real Google review URL is provided.
+- Thumbs up opens the restaurant’s Google review page: https://g.page/r/CWCXHDwQblEwEAE/review. The old preview URL redirects there too.
 - Thumbs down opens a private feedback form. Customers can also open this form from the home page.
-- The home, private feedback, and confirmation screens omit the additional public-review section. The thumbs-up button still opens the review placeholder.
+- The home, private feedback, and confirmation screens omit the additional public-review section. The thumbs-up button opens Google reviews.
 - Green and red accents match the TMC logo.
 - Netlify Forms stores submissions privately. A `submission_created` email hook is configured for the restaurant’s privately configured recipient with subject **New TMC private feedback**.
 - Netlify filters submissions for spam. Only verified submissions trigger email notifications; review the Spam view periodically.
@@ -39,4 +39,4 @@ Install the optional browser test dependency with `npm install`. Start the previ
 
 A labelled setup test was accepted on the published website. Netlify initially classified it as spam; it was manually marked verified via the API. Email hook is enabled without pending recipient confirmation. Inbox delivery has not been independently confirmed.
 
-`TMC-Feedback-QR.png` encodes the public URL and was decoded independently to verify it. This is a preview QR: the Google review URL remains a placeholder.
+`TMC-Feedback-QR.png` encodes the public URL and was decoded independently to verify it. The same QR remains valid after connecting the Google review URL.

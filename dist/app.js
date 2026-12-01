@@ -9,7 +9,7 @@ function show(view) {
   window.scrollTo({ top: 0 })
 }
 function openFeedback() { show(formView) }
-document.getElementById('like-button').addEventListener('click', () => { window.location.assign('google-review-demo.html') })
+document.getElementById('like-button').addEventListener('click', () => { window.location.assign('https://g.page/r/CWCXHDwQblEwEAE/review') })
 document.getElementById('dislike-button').addEventListener('click', openFeedback)
 document.getElementById('private-button').addEventListener('click', openFeedback)
 for (const button of document.querySelectorAll('[data-back]')) button.addEventListener('click', () => show(question))
