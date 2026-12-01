@@ -6,7 +6,8 @@ Separate static website for TMC restaurant feedback. The existing menu website i
 
 - Thumbs up opens `dist/google-review-demo.html`, an explicitly labelled placeholder. Replace links in all three HTML pages and the like-button destination in `dist/app.js` when the real Google review URL is provided.
 - Thumbs down opens a private feedback form. Customers can also open this form from the home page.
-- The same public Google-review option remains available to everyone, including on the private form and confirmation.
+- The home, private feedback, and confirmation screens omit the additional public-review section. The thumbs-up button still opens the review placeholder.
+- Green and red accents match the TMC logo.
 - Netlify Forms stores submissions privately. A `submission_created` email hook is configured for the restaurant’s privately configured recipient with subject **New TMC private feedback**.
 - Netlify filters submissions for spam. Only verified submissions trigger email notifications; review the Spam view periodically.
 - The form includes an invisible honeypot, length limits, required-field validation, safe text rendering, pending-submit state, and retry on errors. No analytics or local storage.

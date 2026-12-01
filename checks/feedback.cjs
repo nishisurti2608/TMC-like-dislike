@@ -9,7 +9,7 @@ const assert = require('node:assert/strict');
  await page.screenshot({path:'checks/home-mobile.png',fullPage:true});
  await page.locator('#like-button').click(); await page.waitForURL('**/google-review-demo.html');
  await page.goto('http://127.0.0.1:5190/'); await page.locator('#dislike-button').click();
- assert.equal(await page.locator('.review-option a').isVisible(),true);
+ assert.equal(await page.locator('.review-option').count(),0);
  await page.locator('[type=submit]').click();assert.equal(await page.locator('#confirmation-view').isVisible(),false);
  await page.locator('[name=name]').fill('   ');await page.locator('[name=order]').fill('Test order');await page.locator('[name=comments]').fill('Test comments');await page.locator('[type=submit]').click();
  assert.equal(await page.locator('[name=name]').evaluate(e=>e.validity.valid),false);
