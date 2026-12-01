@@ -1,0 +1,6 @@
+.netlify/
+node_modules/
+*.local
+.env*
+checks/*.png
+.DS_Store
